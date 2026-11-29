@@ -1,13 +1,13 @@
 # Almacenamiento — Repo B
 
-> Generado por GitHub Actions el 2026-11-22 13:51 UTC.
+> Generado por GitHub Actions el 2026-11-29 14:50 UTC.
 
 ## Estado
 
 | Métrica | Valor | Estado |
 | --- | --- | --- |
 | `public/content-uploads/` (árbol) | 0.00 MB | 🟢 |
-| Tamaño total del repo (size-pack) | 0.03 MB (33.63 KiB) | 🟢 |
+| Tamaño total del repo (size-pack) | 0.03 MB (33.93 KiB) | 🟢 |
 
 ## Umbrales (spec §17.4)
 
